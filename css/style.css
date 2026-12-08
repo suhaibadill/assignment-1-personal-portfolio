@@ -111,7 +111,7 @@ span {
   margin-top: 40px;
 }
 
-#about .about-img img{
+#about .about-img img {
   width: 200px;
   float: left;
   border-radius: 50%;
@@ -152,10 +152,13 @@ span {
 
 #skills .skill-card {
   width: 22%;
+  float: left;
+  padding: 0 20px;
+}
+
+#skills .skill-card .inner {
   background: linear-gradient(160deg, #ffffff, #f7faff);
   padding: 30px 0 30px 20px;
-  float: left;
-  margin: 0 20px 10px 0;
   border-radius: 15px;
   border: 1px solid #d3e2f4;
   box-shadow: 0px 1px 5px 0 #dee9f7;
