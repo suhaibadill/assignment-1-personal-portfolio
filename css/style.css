@@ -111,7 +111,7 @@ span {
   margin-top: 40px;
 }
 
-#about .about-img {
+#about .about-img img{
   width: 200px;
   float: left;
   border-radius: 50%;
