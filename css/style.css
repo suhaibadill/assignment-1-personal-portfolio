@@ -87,8 +87,7 @@ span {
 }
 
 .header .nav {
-  width: fit-content;
-  margin: auto;
+  text-align: center;
 }
 
 .btn {
@@ -97,7 +96,6 @@ span {
   color: #ffffff;
   background-color: #295785;
   border: 1px solid #ffffff40;
-  float: left;
   margin-left: 15px;
 }
 
@@ -111,9 +109,12 @@ span {
   margin-top: 40px;
 }
 
+#about .about-img {
+  float: left;
+}
+
 #about .about-img img {
   width: 200px;
-  float: left;
   border-radius: 50%;
   margin-right: 40px;
   border: 5px solid #d3e2f4;
